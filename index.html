@@ -1,1 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Guddy ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Georgia,serif;
+background:linear-gradient(160deg,#080c20,#24112f,#090b1c);
+color:#fff0f5;
+text-align:center;
+min-height:100vh;
+overflow-x:hidden;
+}
+.stars{
+position:fixed;inset:0;pointer-events:none;
+background-image:radial-gradient(white 1px,transparent 1px);
+background-size:55px 55px;
+opacity:.25;animation:twinkle 5s infinite alternate;
+}
+@keyframes twinkle{to{opacity:.6}}
+.moon{
+position:fixed;top:45px;right:35px;
+width:65px;height:65px;border-radius:50%;
+background:#fff0c8;
+box-shadow:0 0 40px #ffe6ad;
+opacity:.9;
+}
+.container{
+position:relative;z-index:1;
+max-width:550px;margin:auto;padding:75px 22px 50px;
+}
+h1{font-size:38px;color:#ffb6d0}
+h2{color:#ffd3e2}
+p{line-height:1.9;font-size:17px}
+button{
+background:linear-gradient(135deg,#ff719f,#b44b91);
+border:0;border-radius:30px;padding:15px 25px;
+color:white;font-size:16px;margin:15px 0;
+cursor:pointer;box-shadow:0 0 20px #ff719955;
+}
+.card{
+background:#ffffff0c;border:1px solid #ffffff22;
+border-radius:20px;padding:25px;margin:22px 0;
+backdrop-filter:blur(8px);
+}
+.hidden{display:none}
+.heart{position:fixed;bottom:-20px;animation:rise 6s linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+<div class="moon"></div>
+
+<div class="container">
+
+<h1>For My Lovely ❤️</h1>
+<p>A little universe made just for you, Guddy.</p>
+
+<div class="card">
+<h2>My cute angry cat 🐱</h2>
+<p>
+Hey Guddy...<br>
+There's a little surprise waiting for you.
+</p>
+<button onclick="openGift()">Open Your Gift 🎁</button>
+</div>
+
+<div id="gift" class="hidden">
+
+<div class="card">
+<h2>To My Lovely 🌙</h2>
+<p>
+If the moon could listen to everything I feel,
+it would stay awake all night just to hear your name.
+<br><br>
+You're my favorite little chaos,
+my cutest angry cat,
+and a beautiful thought that makes ordinary days special.
+<br><br>
+Even your little anger has its own charm,
+and your smile makes the world feel softer.
+<br><br>
+Guddy, you deserve happiness, peace,
+and all the beautiful things life has to offer.
+</p>
+</div>
+
+<div class="card">
+<h2>🎆 Happy New Year, Guddy 🎆</h2>
+<p>
+A new year means new memories,
+new smiles, and new reasons to be happy.
+<br><br>
+May this year bring you success,
+peace, good health, and countless beautiful moments.
+<br><br>
+Never forget how precious you are.
+Keep smiling, my cute angry cat. ❤️
+</p>
+</div>
+
+<div class="card">
+<h2>A Little Secret 💌</h2>
+<p>
+Some people are like stars.
+Even when they're far away,
+they still make the night beautiful.
+<br><br>
+And you, Lovely,
+will always be someone whose existence
+made a little corner of my world brighter.
+</p>
+<button onclick="showSecret()">Tap for one last surprise 💗</button>
+<p id="secret" class="hidden">
+No matter what today looks like,
+I hope tomorrow gives you another reason to smile.
+<br><br>
+With love and warm wishes,<br>
+Your admirer ❤️
+</p>
+</div>
+
+</div>
+
+<p style="font-size:12px;opacity:.6">Made with care, just for Guddy ❤️</p>
+</div>
+
+<script>
+function openGift(){
+document.getElementById('gift').style.display='block';
+document.getElementById('gift').scrollIntoView({behavior:'smooth'});
+}
+function showSecret(){
+document.getElementById('secret').style.display='block';
+}
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML=['❤️','💗','💕','✨'][Math.floor(Math.random()*4)];
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(15+Math.random()*20)+'px';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},700);
+</script>
+
+</body>
+</html>
+
